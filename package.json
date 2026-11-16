@@ -8,5 +8,8 @@
     "flowbite": "^4.0.2",
     "leaflet": "^1.9.4",
     "tailwindcss": "^4.3.5"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
   }
 }

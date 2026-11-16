@@ -706,6 +706,9 @@
   .inset-0 {
     inset: 0px;
   }
+  .inset-x-0 {
+    inset-inline: 0px;
+  }
   .inset-y-0 {
     inset-block: 0px;
   }
@@ -1089,6 +1092,9 @@
   }
   .mt-32 {
     margin-top: calc(var(--spacing) * 32);
+  }
+  .mt-40 {
+    margin-top: calc(var(--spacing) * 40);
   }
   .-mr-1 {
     margin-right: calc(var(--spacing) * -1);
@@ -1597,9 +1603,6 @@
   .transform-none {
     transform: none;
   }
-  .animate-\[spin_3s_linear_infinite\] {
-    animation: spin 3s linear infinite;
-  }
   .animate-pulse {
     animation: var(--animate-pulse);
   }
@@ -2061,10 +2064,6 @@
   .border-dashed {
     --tw-border-style: dashed;
     border-style: dashed;
-  }
-  .border-solid {
-    --tw-border-style: solid;
-    border-style: solid;
   }
   .border-blue-300 {
     border-color: var(--color-blue-300);
@@ -2570,8 +2569,20 @@
     --tw-gradient-from: var(--color-blue-50);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .from-blue-400 {
+    --tw-gradient-from: var(--color-blue-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
   .from-blue-500 {
     --tw-gradient-from: var(--color-blue-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-blue-700 {
+    --tw-gradient-from: var(--color-blue-700);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-blue-900 {
+    --tw-gradient-from: var(--color-blue-900);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
   .from-cyan-400 {
@@ -2729,6 +2740,10 @@
   }
   .to-red-600 {
     --tw-gradient-to: var(--color-red-600);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-sky-600 {
+    --tw-gradient-to: var(--color-sky-600);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
   .to-teal-600 {
@@ -3793,9 +3808,6 @@
     .sm\:mt-0 {
       margin-top: 0px;
     }
-    .sm\:block {
-      display: block;
-    }
     .sm\:flex {
       display: flex;
     }
@@ -3816,6 +3828,9 @@
     }
     .sm\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
+    }
+    .sm\:px-16 {
+      padding-inline: calc(var(--spacing) * 16);
     }
     .sm\:text-center {
       text-align: center;
@@ -3946,6 +3961,19 @@
     .lg\:py-8 {
       padding-block: calc(var(--spacing) * 8);
     }
+    .lg\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    .lg\:text-xl {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+  }
+  @media (width >= 80rem) {
+    .xl\:px-48 {
+      padding-inline: calc(var(--spacing) * 48);
+    }
   }
   .rtl\:rotate-180:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
     rotate: 180deg;
@@ -3958,12 +3986,6 @@
   }
   .dark\:border-gray-700:where([data-theme=dark], [data-theme=dark] *) {
     border-color: var(--color-gray-700);
-  }
-  .dark\:border-gray-800:where([data-theme=dark], [data-theme=dark] *) {
-    border-color: var(--color-gray-800);
-  }
-  .dark\:border-white:where([data-theme=dark], [data-theme=dark] *) {
-    border-color: var(--color-white);
   }
   .dark\:bg-gray-600:where([data-theme=dark], [data-theme=dark] *) {
     background-color: var(--color-gray-600);
