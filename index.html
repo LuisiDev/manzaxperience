@@ -14,9 +14,11 @@
 
 <body class="bg-slate-950 text-white antialiased">
 
-    <video autoplay loop muted playsinline aria-hidden="true"
-        class="mask1 fixed inset-0 z-0 h-screen w-screen object-cover object-center pointer-events-none">
-        <source src="./assets/video/proximamente.webm" type="video/mp4">
+    <video autoplay loop muted playsinline webkit-playsinline preload="auto"
+        poster="./assets/img/poster-proximamente.jpg" aria-hidden="true"
+        class="mask1 fixed inset-0 z-0 h-full w-full object-cover object-center pointer-events-none">
+        <source src="./assets/video/proximamente.webm" type="video/webm">
+        <source src="./assets/video/proximamente.mp4" type="video/mp4">
         Tu navegador no soporta la reproducción de video.
     </video>
 
