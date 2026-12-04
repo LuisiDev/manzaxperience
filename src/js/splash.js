@@ -9,7 +9,7 @@ export function initSplashScreen() {
 
     if (!splashScreen || !splashLogo || !splashTextWrapper || !splashText || !mainContent) return;
 
-    // 1. Mostrar el logo desde abajo (Como el texto mide 0, el logo sale exactamente en el centro)
+    // 1. Mostrar el logo desde abajo (centrado porque el texto mide 0)
     requestAnimationFrame(() => {
         setTimeout(() => {
             splashLogo.classList.remove("opacity-0", "translate-y-8");
@@ -17,26 +17,27 @@ export function initSplashScreen() {
         }, 100);
     });
 
-    // 2. Expandir el espacio del texto (Esto empuja el logo a la izquierda suavemente)
+    // 2. Expandir el contenedor al ancho exacto del SVG para empujar el logo sin recortar letras
     setTimeout(() => {
-        // Hacemos crecer el contenedor del texto
+        const targetWidth = Math.ceil(splashText.getBoundingClientRect().width);
+
         splashTextWrapper.classList.remove("max-w-0", "opacity-0");
-        splashTextWrapper.classList.add("max-w-[500px]", "opacity-100");
-        
-        // Hacemos que el texto se deslice a su posición original
+        splashTextWrapper.style.maxWidth = `${targetWidth}px`;
+        splashTextWrapper.classList.add("opacity-100");
+
         splashText.classList.remove("-translate-x-8");
         splashText.classList.add("translate-x-0");
-    }, 1000); // Esperamos 1 segundo para que el logo termine de subir
+    }, 1000);
 
     // 3. Desvanecer y mostrar la app
     setTimeout(() => {
         splashScreen.classList.remove("opacity-100");
         splashScreen.classList.add("opacity-0");
-        
+
         setTimeout(() => {
             splashScreen.classList.add("hidden");
             body.classList.remove("no-scroll");
             mainContent.classList.add("visible");
-        }, 1000); 
-    }, 3200); // Aumenté el tiempo total a 3.2 segundos para que la animación completa luzca bien
+        }, 1000);
+    }, 3200);
 }
